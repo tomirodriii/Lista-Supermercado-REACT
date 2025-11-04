@@ -1,0 +1,111 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #000000; 
+  color: #fff4e6;
+}
+
+/* Título principal */
+h1 {
+  font-size: 3rem;
+  margin-top: -20px;
+  margin-bottom: 1.5rem;
+  color: #ff8000;
+  text-shadow: 0 0 15px #ff8000, 0 0 30px #ff8000;
+}
+
+/* Contenedor general */
+#Todo {
+  background-color: #0a0a0a;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 128, 0, 0.4);
+}
+
+/* Contenedor de 2 columnas con separación */
+.contenedor {
+  display: grid;
+  grid-template-columns: 1fr 5px 1fr; /* izquierda - línea - derecha */
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* Línea divisoria blanca */
+.divisor {
+  background-color: #ffffff;
+  width: 5px;
+  border-radius: 4px;
+}
+
+/* Estilo de los cuadrados (cards) */
+.card {
+  background-color: #111; 
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 128, 0, 0.5);
+  min-height: 400px; /* para que ambos se vean proporcionados */
+}
+
+/* Subtítulos */
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: #ff8000;
+  text-shadow: 0 0 10px #ff8000, 0 0 20px #ff8000;
+}
+
+/* Inputs y select */
+input,
+select {
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #ff8000;
+  background-color: #0d0d0d;
+  color: #fff4e6;
+  font-size: 1rem;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #ff8000;
+  box-shadow: 0 0 8px #ff8000, 0 0 16px #ff8000;
+}
+
+/* Botón */
+button {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #ff8000;
+  color: #000000;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 200ms, transform 100ms, box-shadow 200ms;
+  box-shadow: 0 0 10px #ff8000, 0 0 20px #ff8000;
+}
+
+button:hover {
+  background-color: #e67300;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff8000, 0 0 30px #ff8000;
+}
+
+/* Lista de productos */
+.lista-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-card li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 128, 0, 0.5);
+}
